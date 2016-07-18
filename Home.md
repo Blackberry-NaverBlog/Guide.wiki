@@ -1,1 +1,1 @@
-[https://github.com/Blackberry-NaverBlog/Guide/wiki](https://github.com/Blackberry-NaverBlog/Guide/wiki)
+[https://github.com/Blackberry-NaverBlog/Guide/wiki/%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80](https://github.com/Blackberry-NaverBlog/Guide/wiki/%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
