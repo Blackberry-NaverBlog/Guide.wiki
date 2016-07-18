@@ -1,5 +1,5 @@
 [메인 페이지](https://github.com/Blackberry-NaverBlog/Guide/wiki/%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)    
-[자주 묻는 질문들](https://github.com/Plailect/Guide/wiki/FAQ)    
+[자주 묻는 질문들](https://github.com/Blackberry-NaverBlog/Guide/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8%EB%93%A4)    
 [문제해결](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
 **[가이드를 시작하기 전에](https://github.com/Plailect/Guide/wiki/Get-Started)**
 
