@@ -1,0 +1,12 @@
+arm9loaderhax 자체를 설치하는 것은 마더보드에 납땜이 된 기기의 NAND 칩의 펌웨어 파티션의 payload 파일을 설치하는 것입니다. 이 payload(페이로드)들은 거의 드물게 업데이트 되며 arm9loaderhax.bin을 SD카드에서 로딩하기 위해만 쓰입니다. 본 가이드 같은 경우에는 Luma3DS죠.
+
+현재까지로서는 arm9loaderhax 자체는 업데이트가 한 번 밖에 되지 않았습니다.
+
+예전 버전의 arm9loaderhax(가끔 "v1"이라고 언급되는데 SafeA9LHInstaller v1으로 설치되어서 그런 겁니다)는 [Delebile님의 첫번째 적용방식](https://github.com/delebile/arm9loaderhax)의 최신버전이었습니다.
+
+새로운 버전의 arm9loaderhax는(가끔 "v2"라고 불리는데 SafeA9LHInstaller 또는 FIRM81으로 설치되었기 때문입니다. 펌웨어 버전 8.1파일을 이용하여 더 큰 페이로드를 실행할 수 있는 공간을 만들었습니다.) [Delebile님의 첫번째 적용방식](https://github.com/delebile/arm9loaderhax)의 [AuroraWright님의 파생된 방법](https://github.com/AuroraWright/arm9loaderhax)의 최신 버전을 사용합니다.
+
+현 시기에서 업데이트를 함으로서 주어지는 장점은 크게 없고 미래의 arm9loaderhax.bin 파일들의 호환성을 위한 것입니다. 따라서 완전히 선택을 하나마나이죠.
+
+CtrBootManager9 사용자분들께서는 arm9loaderhax v2와 호환이 가능한 [OperationNT414C님의 CtrBootManager의 파생버전](https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7)을 사용하셔야만 합니다.
+
