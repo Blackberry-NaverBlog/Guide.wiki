@@ -18,7 +18,7 @@
 [9.2.0 업데이트 방법들](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
 [지역 변경](https://github.com/Plailect/Guide/wiki/Region-Changing)      
 [납땜으로 다운그레이드](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)    
-[arm9loaderhax 업데이트 방법](https://github.com/Plailect/Guide/wiki/Updating-arm9loaderhax/)    
+[arm9loaderhax 업데이트 방법](https://github.com/Blackberry-NaverBlog/Guide/wiki/arm9loaderhax-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%B0%A9%EB%B2%95)    
 
 [기부](https://github.com/Plailect/Guide/wiki/Donations)    
 [도움을 주신 분들](https://github.com/Plailect/Guide/wiki/Credits)    
