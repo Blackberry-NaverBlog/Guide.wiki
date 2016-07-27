@@ -17,3 +17,16 @@ Screeninit(화면 켜짐) arm9loaderhax 페이로드들은 arm9loaderhax.bin에�
 * [data_input_v2.zip](https://plailect.github.io/Guide/data_input_v2.torrent) ([미러](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([미러](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA)) 최신 버전의 [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
 * 최신 버전의 [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 
+*설명서*
+
+1. SafeA9LHInstaller zip의 arm9loaderhax.bin을 SD카드의 /luma/payloads 폴더에 복사해주세요.
+2. /luma/payloads 폴더의 arm9loaderhax.bin을 down_safea9lhinstaller.bin으로 이름을 바꾸어주세요.
+3. data_input_v2.zip의 a9lh 폴더를 SD카드의 루트로 복사해주세요.
+4. arm9loaderhax.zip의 payload_stage1.bin 과 payload_stage2.bin을 SD카드의 a9lh 폴더에 복사해주세요.
+5. 3DS에 SD카드를 다시 넣어주세요.
+6. 기기를 십자패드 ↓ 버튼을 누르면서 부팅하세요.
+7. arm9loaderhax를 업데이트하기 위해 Select 버튼을 눌러주세요.
+8. 기기의 전원을 끈 후 SD카드를 컴퓨터에 다시 넣어주세요.
+9. SD카드 루트에 있는 a9lh 폴더를 지워주세요.
+10. /luma/payloads폴더에 있는 down_safea9lhinstaller.bin을 지워주세요.
+11. 3DS에 SD카드를 다시 삽입하시고 부팅하면 완료입니다.
