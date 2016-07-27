@@ -16,5 +16,5 @@
 
 이 부분은 레드낸드에서 실행이 가능한 [Aurora Wright](https://github.com/AuroraWright/)님의 Luma3DS 커스텀 펌웨어를 설치하는 과정을 설명할 것입니다. 이 과정은 arm9 커널에 접근하기 위한 권한이 필요하고 9.2.0으로 다운그레이드한 이유 중 하나입니다.
 
-레드낸드를 만드는 것은 [d0k3](https://github.com/d0k3/)님의 EmuNAND9 홈브류가 하는데 SD카드를 포맷하고 기기의 NAND 칩을 복사하여 SD카드의 파티션에 넣는 겁니다.
+레드낸드를 만드는 것은 [d0k3](https://github.com/d0k3/)님의 EmuNAND9 홈브류가 하는데 SD카드를 포맷하고 기기의 내장 메모리(NAND 칩)를 복사하여 SD카드의 파티션에 넣는 겁니다.
 
