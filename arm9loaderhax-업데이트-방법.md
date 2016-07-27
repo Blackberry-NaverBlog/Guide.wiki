@@ -10,3 +10,10 @@ arm9loaderhax 자체를 설치하는 것은 마더보드에 납땜이 된 기기
 
 CtrBootManager9 사용자분들께서는 arm9loaderhax v2와 호환이 가능한 [OperationNT414C님의 CtrBootManager의 파생버전](https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7)을 사용하셔야만 합니다.
 
+Screeninit(화면 켜짐) arm9loaderhax 페이로드들은 arm9loaderhax.bin에게 권한을 넘기기 전에 스크린을 켜고,(모든 arm9loaderhax.bin들과 작동이 되는 것을 확인하고) noscreeninit(화면 켜짐 없음) arm9loaderhax 페이로드들은 그렇지 않습니다. (arm9loaderhax.bin에게 밝기 같은 것을 조정하고 놔둡니다) 둘 중 아무거나 쓰셔도 됩니다. (본 가이드는 screeninit 페이로드 밖에 없었던 적이 있습니다)
+
+**필요한 것**
+
+* [data_input_v2.zip](https://plailect.github.io/Guide/data_input_v2.torrent) ([미러](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([미러](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA)) 최신 버전의 [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
+* 최신 버전의 [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+
